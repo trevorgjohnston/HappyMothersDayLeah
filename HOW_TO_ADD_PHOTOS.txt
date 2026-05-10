@@ -1,0 +1,12 @@
+All photos are wired up — open index.html and you should see the gallery filled in.
+
+If you ever want to swap or add a photo:
+  1. Drop it into the photos/ folder
+  2. Open index.html, find the line that starts with `const photos = [`
+  3. Either replace one of the existing filenames, or add a new line:
+       { f: 'YOUR_FILE.jpg', cap: 'Caption text here', grad: 'linear-gradient(135deg,#FF5BA3,#FFD23F)' }
+
+Captions show under the placeholder gradient if a file is missing,
+so you'll see right away if a filename is wrong.
+
+Happy Mother's Day to Leah from all of us. 💛
